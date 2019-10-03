@@ -15,3 +15,5 @@
 `python3 manage.py loaddata <file path>`
 ### run server
 `python3 manage.py runserver 0.0.0.0:8000`
+### make schema
+`python3 manage.py generateschema > openapi-schema.yml`
