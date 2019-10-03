@@ -16,4 +16,7 @@
 ### run server
 `python3 manage.py runserver 0.0.0.0:8000`
 ### make schema
-`python3 manage.py generateschema > openapi-schema.yml`
+- デフォ  
+`python3 manage.py generateschema > /code/docs/openapi-schema.yml`
+- drf-yasg  
+`curl http://0.0.0.0:8000/swagger.yaml > /code/docs/swagger.yaml`
