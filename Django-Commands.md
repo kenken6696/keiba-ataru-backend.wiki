@@ -19,6 +19,4 @@
 - デフォ  
 `python3 manage.py generateschema > /code/docs/openapi-schema.yml`
 - drf-yasg  
-`curl http://0.0.0.0:8000/swagger.yaml > /code/docs/swagger.yaml`  
-or
 `python3 api/manage.py generate_swagger > /code/docs/swagger.yaml`
