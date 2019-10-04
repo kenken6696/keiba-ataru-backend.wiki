@@ -19,4 +19,4 @@
 - デフォ  
 `python3 manage.py generateschema > /code/docs/openapi-schema.yml`
 - drf-yasg  
-`python3 api/manage.py generate_swagger > /code/docs/swagger.yaml`
+`python3 api/manage.py generate_swagger > /code/docs/swagger.yml`
